@@ -37,9 +37,10 @@ footer{max-width:620px;margin:0 auto;padding:0 16px 30px;font-size:.8rem;color:v
 <h1>Save $1,000 by Christmas 2027</h1>
 <p class="sub"><b>$20 a week × 50 weeks = $1,000.</b> Print the tracker, tick one box every Monday, and next Christmas is paid for in cash.</p>
 <picture><source srcset="preview.webp" type="image/webp"><img src="preview.jpg" width="900" height="600" alt="Preview of the free 2027 Christmas Savings Challenge tracker: dated 50-week table and color-in savings jar"></picture>
-<a class="btn dl" href="https://github.com/moneymathlab/moneymathlab.github.io/releases/download/free-tracker-2027/Christmas_Savings_Challenge_2027_US_Letter.pdf" download>Download the free PDF (US Letter)</a>
-<a class="btn dl2" href="https://github.com/moneymathlab/moneymathlab.github.io/releases/download/free-tracker-2027/Christmas_Savings_Challenge_2027_A4.pdf" download>A4 version</a>
+<a class="btn dl" href="https://github.com/moneymathlab/moneymathlab.github.io/releases/download/free-tracker-2027/MML_2027_Savings_Challenge_US_Letter.pdf" onclick="nx()" download>Download the free PDF (US Letter)</a>
+<a class="btn dl2" href="https://github.com/moneymathlab/moneymathlab.github.io/releases/download/free-tracker-2027/MML_2027_Savings_Challenge_A4.pdf" onclick="nx()" download>A4 version</a>
 <p class="note">Free. No email, no sign-up. 6 pages: how it works, pick your amount, dated tracker (Mondays Jan 4 to Dec 13, 2027), color-in jar, undated tracker for any start date.</p>
+<div id="nx" class="card" style="display:none;border:2px solid var(--g)"><h2>Your tracker is downloading ✓</h2><p>Print page 3 and tick your first Monday. Saving for more than one thing in 2027? The kit below keeps every goal in one spreadsheet.</p><a class="btn buy" href="#kit">See what the kit does</a></div>
 
 <div class="card"><h2>Not $1,000? Pick your number</h2>
 <div class="row"><div><label for="goal">Savings goal ($)</label><input id="goal" inputmode="decimal" value="1000"></div>
@@ -49,14 +50,16 @@ footer{max-width:620px;margin:0 auto;padding:0 16px 30px;font-size:.8rem;color:v
 <table><tr><th>Goal</th><th>Week (50)</th><th>Payday (25)</th><th>Day (350)</th></tr><tr><td>$500</td><td>$10</td><td>$20</td><td>$1.43</td></tr><tr><td>$1,000</td><td>$20</td><td>$40</td><td>$2.86</td></tr><tr><td>$1,500</td><td>$30</td><td>$60</td><td>$4.29</td></tr><tr><td>$2,000</td><td>$40</td><td>$80</td><td>$5.71</td></tr><tr><td>$2,500</td><td>$50</td><td>$100</td><td>$7.14</td></tr></table>
 </div>
 
-<div class="card" style="border:2px solid var(--r)"><h2>Want the spreadsheet to do the math?</h2>
+<div class="card" id="kit" style="border:2px solid var(--r)"><h2>Saving for more than one thing in 2027?</h2>
 <p>One Excel / Google Sheets file for your whole 2027: savings goals (per week, per paycheck, per day), the 52-week challenge ($1,378), the 100 envelope challenge ($5,050), an emergency fund planner and a monthly planner, all on one dashboard. Plus 6 printable pages.</p>
-<p class="price">$12.99</p>
+<picture><source srcset="kit.webp" type="image/webp"><img src="kit.jpg" width="900" height="506" alt="Smart Savings Master Kit 2027 dashboard and printable challenge page, shown with example data" loading="lazy"></picture>
+<p class="note">Dashboard shown with example data.</p>
+<table style="margin-top:10px"><tr><th>What you get</th><th>Free</th><th>$3.99</th><th>$12.99 kit</th></tr><tr><td>50-week $1,000 tracker (printable)</td><td>✓</td><td>–</td><td><b>✓</b></td></tr><tr><td>Savings goal calculator: per week, per paycheck, per day</td><td>–</td><td>–</td><td><b>✓ up to 8 goals</b></td></tr><tr><td>52-week challenge, dated ($1,040 / $1,378)</td><td>–</td><td>–</td><td><b>✓</b></td></tr><tr><td>100 envelope challenge ($2,525 to $10,100+)</td><td>–</td><td>✓</td><td><b>✓</b></td></tr><tr><td>Emergency fund planner (3 to 12 months)</td><td>–</td><td>–</td><td><b>✓</b></td></tr><tr><td>Monthly planner + dashboard with chart</td><td>–</td><td>envelopes only</td><td><b>✓</b></td></tr><tr><td>Excel + Google Sheets</td><td>PDF only</td><td>✓</td><td><b>✓</b></td></tr></table>
+<p class="price" style="margin-top:12px">$12.99 <span class="note">one-time</span></p>
 <a class="btn buy" href="https://6125464634969.gumroad.com/l/smart-savings-kit">Get the Smart Savings Master Kit 2027</a>
-<p class="note">One-time payment through Gumroad. Instant download. Excel and Google Sheets.</p>
+<p class="note">Paid securely through Gumroad (card or PayPal). Instant download: a .zip with the .xlsx and printable PDFs. Works in Excel and in Google Sheets (File &gt; Import).</p>
 <p class="note">Only doing the envelopes? <a href="https://6125464634969.gumroad.com/l/lkrrg">100 Envelope Challenge tracker</a> ($3.99).</p>
 </div>
-
 <div class="card"><h2>How to make it stick</h2><ul>
 <li>Pick a day you get paid or a fixed day, and move the money the same day.</li>
 <li>Keep it apart from spending money: a jar, an envelope or a separate savings account.</li>
@@ -69,4 +72,5 @@ const f=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFraction
 function c(){const g=n('goal'),w=Math.max(1,Math.round(n('weeks')));$('w').textContent=f(g/w);$('p').textContent=f(g/(w/2));$('d').textContent=f(g/(w*7));
 $('msg').textContent='Save '+f(g/w)+' a week for '+w+' weeks to reach '+f(g)+'. Write it on page 2 and use the undated tracker on page 5.';}
 ['goal','weeks'].forEach(i=>$(i).addEventListener('input',c));c();
+function nx(){const e=$('nx');if(e)e.style.display='block';}
 </script></body></html>
