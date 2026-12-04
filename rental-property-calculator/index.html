@@ -33,4 +33,4 @@ const usd0=v=>'$'+Math.round(v).toLocaleString('en-US');
 function mo(m){if(!isFinite(m))return 'never';const y=Math.floor(m/12),r=m%12;return m+' months'+(y?` (${y} yr${y>1?'s':''}${r?' '+r+' mo':''})`:'');}
 function calc(){const pr=num('pr'),dp=num('dp')/100,L=pr*(1-dp),r=num('rt')/1200,n=num('tm')*12;const pmt=r>0?L*r/(1-Math.pow(1+r,-n)):L/n;
 const rent=num('rent'),egi=rent*(1-num('vac')/100),opex=num('tax')/12+num('ins')/12+rent*num('var')/100,noi=egi-opex,cf=noi-pmt,cash=pr*dp+num('cc');
-$('pm').textContent=usd(pmt);$('noi').textContent=usd(noi);$('cf').textContent=usd(cf);$('cap').textContent=(noi*12/pr*100).toFixed(2)+'%';$('coc').textContent=(cf*12/cash*100).toFixed(2)+'%';$('ds').textContent=(noi/pmt).toFixed(2);}calc();</script></body></html>
+$('pm').textContent=usd(pmt);$('noi').textContent=usd(noi);$('cf').textContent=usd(cf);$('cap').textContent=(noi*12/pr*100).toFixed(2)+'%';$('coc').textContent=(cf*12/cash*100).toFixed(2)+'%';$('ds').textContent=(noi/pmt).toFixed(2);}calc();</script><script data-goatcounter="https://moneymathlab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

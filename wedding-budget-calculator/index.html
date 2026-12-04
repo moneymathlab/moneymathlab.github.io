@@ -35,4 +35,4 @@ function calc(){const b=num('wb'),g=num('wg'),s=num('ws'),c=num('wc')/100,pc=par
 let months=(d.getFullYear()-now.getFullYear())*12+(d.getMonth()-now.getMonth());if(d.getDate()<now.getDate())months-=1;months=Math.max(months,1);
 const left=Math.max(b-s,0);$('pg').textContent=g>0?usd(b/g):'-';$('left').textContent=usd0(left);$('pmo').textContent=usd(left/months);
 $('ppc').textContent=usd(left/(months*pc/12));$('cont').textContent=usd0(b*c);$('vend').textContent=usd0(b*(1-c));
-$('wmsg').textContent=isNaN(d)?'':months+' full months until the wedding. Per paycheck assumes '+pc+' paychecks a year.';}calc();</script></body></html>
+$('wmsg').textContent=isNaN(d)?'':months+' full months until the wedding. Per paycheck assumes '+pc+' paychecks a year.';}calc();</script><script data-goatcounter="https://moneymathlab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

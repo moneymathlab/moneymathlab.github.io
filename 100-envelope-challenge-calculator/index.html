@@ -33,4 +33,4 @@ const usd0=v=>'$'+Math.round(v).toLocaleString('en-US');
 function mo(m){if(!isFinite(m))return 'never';const y=Math.floor(m/12),r=m%12;return m+' months'+(y?` (${y} yr${y>1?'s':''}${r?' '+r+' mo':''})`:'');}
 function calc(){const m=parseFloat($('mult').value),pw=num('pw'),pc=parseFloat($('pc').value),tot=5050*m;if(pw<=0)return;const wk=100/pw;
 $('tot').textContent=usd0(tot);$('wk').textContent=(Math.round(wk*10)/10);$('pw2').textContent=usd(tot/wk);$('pp').textContent=usd(tot/(wk*pc/52));
-const d=new Date($('sd').value);if(!isNaN(d)){d.setDate(d.getDate()+Math.ceil(wk*7));$('fin').textContent='Planned finish: '+d.toDateString()+'. 1 + 2 + … + 100 = 5,050.';}}calc();</script></body></html>
+const d=new Date($('sd').value);if(!isNaN(d)){d.setDate(d.getDate()+Math.ceil(wk*7));$('fin').textContent='Planned finish: '+d.toDateString()+'. 1 + 2 + … + 100 = 5,050.';}}calc();</script><script data-goatcounter="https://moneymathlab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

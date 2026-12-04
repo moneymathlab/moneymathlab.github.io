@@ -33,4 +33,4 @@ const usd0=v=>'$'+Math.round(v).toLocaleString('en-US');
 function mo(m){if(!isFinite(m))return 'never';const y=Math.floor(m/12),r=m%12;return m+' months'+(y?` (${y} yr${y>1?'s':''}${r?' '+r+' mo':''})`:'');}
 function calc(){const p=num('np'),w=num('w2'),base=Math.max(0,p*0.9235),cap=Math.max(0,192300-w);if(base<400){$('se').textContent='$0.00';$('ss').textContent='-';$('mc').textContent='-';$('hf').textContent='-';$('w').textContent='No self-employment tax is due when 92.35% of net earnings is under $400.';return;}
 const ss=Math.min(base,cap)*0.124,mc=base*0.029,t=ss+mc;$('se').textContent=usd(t);$('ss').textContent=usd(ss);$('mc').textContent=usd(mc);$('hf').textContent=usd(t/2);
-$('w').textContent='Based on 92.35% of net profit = '+usd(base)+'. Income tax is extra. The 0.9% Additional Medicare Tax on high earners is not included.';}calc();</script></body></html>
+$('w').textContent='Based on 92.35% of net profit = '+usd(base)+'. Income tax is extra. The 0.9% Additional Medicare Tax on high earners is not included.';}calc();</script><script data-goatcounter="https://moneymathlab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

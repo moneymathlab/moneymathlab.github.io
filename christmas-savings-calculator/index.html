@@ -34,4 +34,4 @@ function mo(m){if(!isFinite(m))return 'never';const y=Math.floor(m/12),r=m%12;re
 function calc(){const b=num('cb'),s=num('cs'),d0=new Date($('c0').value+'T00:00'),d1=new Date($('c1').value+'T00:00'),pc=parseFloat($('cp').value);
 if(isNaN(d0)||isNaN(d1)||d1<d0){$('cm').textContent='Check the two dates.';return;}const w=Math.floor((d1-d0)/864e5/7)+1,left=Math.max(b-s,0);
 $('pw').textContent=usd(left/w);$('nw').textContent=w;$('pp').textContent=usd(left/(w*pc/52));$('pm').textContent=usd(left/(w*12/52));
-$('cm').textContent='Still to save: '+usd0(left)+'. '+w+' weekly deposits from '+d0.toDateString()+' to '+d1.toDateString()+'. Per paycheck assumes '+pc+' paychecks a year.';}calc();</script></body></html>
+$('cm').textContent='Still to save: '+usd0(left)+'. '+w+' weekly deposits from '+d0.toDateString()+' to '+d1.toDateString()+'. Per paycheck assumes '+pc+' paychecks a year.';}calc();</script><script data-goatcounter="https://moneymathlab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
